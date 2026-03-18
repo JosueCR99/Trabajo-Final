@@ -1,0 +1,101 @@
+/* =========================================
+   Estilos para el Contenido de Información
+   (Main de la página de documentación)
+   ========================================= */
+
+/* Centrar el contenido y darle aire */
+main {
+    max-width: 800px; /* Ancho óptimo para lectura */
+    margin: 40px auto; /* Centrado horizontal y margen arriba/abajo */
+    padding: 0 20px; /* Padding lateral para móviles */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* Tipografía limpia */
+    color: #333;
+    line-height: 1.8; /* Interlineado amplio para no cansar la vista */
+}
+
+/* Estilo para todas las secciones dentro de main */
+main section {
+    background-color: #fff;
+    padding: 30px;
+    margin-bottom: 30px; /* Espacio entre tarjetas */
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05); /* Sombra suave */
+    border-left: 5px solid #007bff; /* Acento azul a la izquierda */
+    transition: transform 0.2s ease;
+}
+
+/* Efecto sutil al pasar el ratón por encima */
+main section:hover {
+    transform: translateX(5px);
+}
+
+/* Estilo de los títulos H2 */
+main h2 {
+    color: #007bff; /* Color azul tecnológico */
+    font-size: 2rem;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #eee; /* Línea divisoria sutil */
+    padding-bottom: 10px;
+    display: flex;
+    align-items: center;
+}
+
+/* Estilo opcional: Añadir un icono antes del H2 (usando emojis por simplicidad) */
+#introduccion h2::before { content: "🚀 "; font-size: 1.5rem; margin-right: 10px; }
+#objetivos h2::before { content: "🎯 "; font-size: 1.5rem; margin-right: 10px; }
+#descripcion h2::before { content: "📝 "; font-size: 1.5rem; margin-right: 10px; }
+#funcionalidades h2::before { content: "⚙️ "; font-size: 1.5rem; margin-right: 10px; }
+#tecnologias h2::before { content: "💻 "; font-size: 1.5rem; margin-right: 10px; }
+#conclusion h2::before { content: "✅ "; font-size: 1.5rem; margin-right: 10px; }
+
+
+/* Estilo de los párrafos */
+main p {
+    font-size: 1.1rem;
+    margin-bottom: 15px;
+}
+
+/* Resaltar texto importante (tag strong) */
+main strong {
+    color: #007bff;
+    font-weight: 600;
+}
+
+/* Estilo para las listas (UL) */
+main ul {
+    list-style: none; /* Quitamos los puntos por defecto */
+    padding-left: 10px;
+}
+
+/* Estilo para los elementos de la lista (LI) */
+main ul li {
+    font-size: 1.1rem;
+    position: relative;
+    padding-left: 30px;
+    margin-bottom: 15px;
+}
+
+/* Crear viñetas personalizadas con CSS (checks azules) */
+main ul li::before {
+    content: "✓"; /* Símbolo de check */
+    position: absolute;
+    left: 0;
+    color: #28a745; /* Color verde para los checks */
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+/* --- Responsive (Ajustes para móviles) --- */
+@media (max-width: 768px) {
+    main {
+        margin: 20px auto;
+    }
+
+    main section {
+        padding: 20px;
+    }
+
+    main h2 {
+        font-size: 1.6rem;
+    }
+}

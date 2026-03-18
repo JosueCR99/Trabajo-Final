@@ -1,0 +1,100 @@
+/* --- Estilos Específicos para la Página de Contacto --- */
+
+.contacto {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px;
+    display: flex;
+    flex-wrap: wrap; /* Permite que el mapa baje en pantallas pequeñas */
+    gap: 30px;
+    align-items: flex-start;
+}
+
+/* --- Formulario --- */
+.formulario {
+    flex: 1;
+    min-width: 320px;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    border-top: 5px solid #0d6efd; /* Azul que combina con tus botones */
+}
+
+.formulario h2 {
+    margin-bottom: 25px;
+    color: #333;
+    font-size: 1.8rem;
+    text-align: center;
+}
+
+.formulario label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #555;
+}
+
+.formulario input, 
+.formulario textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 1rem;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.formulario input:focus, 
+.formulario textarea:focus {
+    border-color: #0d6efd;
+    box-shadow: 0 0 8px rgba(13, 110, 253, 0.2);
+    outline: none;
+}
+
+.formulario textarea {
+    height: 150px;
+    resize: vertical;
+}
+
+/* --- Botón del Formulario --- */
+.button {
+    background-color: #0d6efd;
+    color: white;
+    border: none;
+    padding: 15px;
+    width: 100%;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.button:hover {
+    background-color: #0b5ed7;
+    transform: translateY(-2px);
+}
+
+/* --- Mapa --- */
+.mapa {
+    flex: 1.2; /* El mapa es ligeramente más ancho que el formulario */
+    min-width: 320px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    height: 520px; /* Ajustado para alinear con el formulario */
+}
+
+/* --- Adaptación para Móviles --- */
+@media (max-width: 768px) {
+    .contacto {
+        flex-direction: column;
+        margin: 20px auto;
+    }
+    
+    .mapa {
+        width: 100%;
+        height: 350px;
+    }
+}

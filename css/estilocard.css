@@ -1,0 +1,152 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f9;
+}
+
+/* Contenedor */
+.contenedor {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+/* Productos en fila */
+.productos {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap; /* importante para que no se rompa en pantallas pequeñas */
+}
+
+/* =========================================
+   MODIFICACIÓN: Tarjetas más altas
+   ========================================= */
+.tarjeta {
+    background: #fff;
+    border-radius: 15px;
+    width: 300px;
+    
+    /* MODIFICACIÓN: Altura mínima aumentada de ~450px a 580px */
+    min-height: 580px; 
+    
+    overflow: hidden;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s ease;
+}
+
+.tarjeta:hover {
+    transform: translateY(-8px);
+}
+
+/* Colores de acento superior */
+.verde {
+    border-top: 6px solid #28a745;
+}
+
+.rojo {
+    border-top: 6px solid #dc3545;
+}
+
+.amarillo {
+    border-top: 6px solid #ffc107;
+}
+
+/* =========================================
+   MODIFICACIÓN: Imagen más alta
+   ========================================= */
+.imagen {
+    width: 100%;
+    
+    /* MODIFICACIÓN: Altura aumentada de 200px a 320px 
+       para que los teléfonos quepan mejor */
+    height: 320px; 
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #f9f9f9;
+    padding: 20px; /* Un poco de aire interno */
+}
+
+.imagen img {
+    max-width: 90%; /* Un poco más grande para llenar el espacio */
+    max-height: 90%; /* No queremos que toque los bordes */
+    object-fit: contain; /* Mantiene la proporción sin recortar */
+}
+
+/* =========================================
+   MODIFICACIÓN: Info ajustada
+   ========================================= */
+.info {
+    padding: 25px; /* Un poco más de padding */
+    flex-grow: 1; /* Esto empuja el footer hacia abajo */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between; /* Distribuye info y precio */
+}
+
+.info h2 {
+    font-size: 18px;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.info p {
+    font-size: 14px;
+    color: #666;
+    line-height: 1.4; /* Mejor legibilidad */
+    margin-bottom: 15px;
+}
+
+.precio {
+    font-size: 22px; /* Un poco más grande */
+    color: #0d6efd;
+    font-weight: bold;
+    display: block;
+    margin-bottom: 10px;
+    margin-top: auto; /* Empuja el precio al final de la info */
+}
+
+/* Estrellas */
+.estrellas {
+    color: #ffc107;
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+
+/* Footer (Contenedor del botón) */
+.tarjeta footer {
+    padding: 20px; /* Un poco más de aire */
+    text-align: center;
+    background-color: #fbfbfb; /* Ligero tono para diferenciar */
+    border-top: 1px solid #eee;
+}
+
+/* Botón de compra */
+.btn {
+    background: #0d6efd;
+    color: white;
+    border: none;
+    padding: 14px; /* Botón más alto y táctil */
+    border-radius: 8px;
+    cursor: pointer;
+    width: 100%;
+    font-size: 16px;
+    font-weight: bold;
+    text-transform: uppercase; /* Estilo más comercial */
+    letter-spacing: 1px;
+    transition: background 0.2s;
+}
+
+.btn:hover {
+    background: #0b5ed7;
+}

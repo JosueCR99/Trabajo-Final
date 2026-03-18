@@ -1,0 +1,108 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:Arial, Helvetica, sans-serif;
+
+/* Esto hace que el footer se vaya abajo */
+display:flex;
+flex-direction:column;
+min-height:100vh;
+}
+
+main{
+flex:1;
+padding:40px;
+}
+
+/* FOOTER */
+
+.footer{
+background:#1f2933;
+color:white;
+padding:40px 80px;
+}
+
+.footer-contenido{
+display:flex;
+justify-content:space-between;
+flex-wrap:wrap;
+}
+
+.footer-nav ul{
+list-style:none;
+background-color: #1f2933;
+}
+
+.footer-nav li{
+margin:6px 0;
+}
+
+.footer-nav a{
+text-decoration:none;
+color:#cbd5e1;
+}
+
+.footer-nav a:hover{
+color:white;
+}
+
+.newsletter{
+max-width:300px;
+}
+
+.newsletter p{
+margin:10px 0;
+}
+
+.form-suscripcion{
+display:flex;
+}
+
+.form-suscripcion input{
+padding:8px;
+border:none;
+outline:none;
+flex:1;
+}
+
+.form-suscripcion button{
+padding:8px 15px;
+border:none;
+background:#2563eb;
+color:white;
+cursor:pointer;
+transition:0.3s;
+}
+
+.form-suscripcion button:hover{
+background:#1d4ed8;
+}
+
+.footer-inferior{
+display:flex;
+justify-content:space-between;
+align-items:center;
+margin-top:30px;
+padding-top:20px;
+border-top:1px solid #374151;
+}
+
+.redes-sociales a{
+color:white;
+margin-left:10px;
+text-decoration:none;
+}
+
+img{
+    width: 25px;
+    height: 25px;
+}
+
+input{
+    background-color: #1f2933;
+    border-style: 2px solid black;
+}
